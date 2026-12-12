@@ -30,8 +30,12 @@
     (it then shows the prices it last saved).</p>
 
     <h2>Camera</h2>
-    <p>The camera is used only to read the QR codes and barcodes you scan. Images are not saved or sent anywhere
-    by the app. On iPhone, scanning uses Apple's built-in scanner.</p>
+    <p>The camera is used only to read the QR codes and barcodes you scan. Scanning a code never saves an image or sends
+    one anywhere. On iPhone, scanning uses Apple's built-in scanner.</p>
+    <p>One optional feature does send a photo: "Add card from a photo", offered only to invited users who enter a
+    photo scanner code. When you take a photo of a card there, it goes to our server (api.vendortagpro.com), which
+    passes it to tcgapi.dev, a card identification service, to name the card. Our server doesn't keep the photo;
+    it only counts how many photos each code has sent. The app doesn't save the photo either.</p>
     <p>On Android, scanning uses Google's code scanner (part of Google Play services and ML Kit), which reads the
     code on the device. To help Google keep it working, it sends Google diagnostic and usage information: device
     details (such as model and Android version), the app's name and version, performance measurements, scanner
